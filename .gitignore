@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log*
+dist
+logs
+.env
+.DS_Store
+
+api_output.txt
+tsconfig.build.tsbuildinfo
